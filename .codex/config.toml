@@ -8,4 +8,4 @@ startup_timeout_sec = 30
 [mcp_servers.context7]
 command = "npx"
 args = ["-y", "@upstash/context7-mcp"]
-startup_timeout_sec = 30
+startup_timeout_sec = 60
