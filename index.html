@@ -3,17 +3,899 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MedGuide</title>
+    <meta
+      name="description"
+      content="LeadFlow helps real estate teams turn property records into staff-approved marketing, qualify leads on WhatsApp and track deals in a Google Sheet."
+    />
+    <title>LeadFlow | Real estate sales and marketing</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
-  <body class="font-sans">
-    <main>
-      <section id="hero" aria-labelledby="hero-title" class="px-6 py-12">
-        <h1 id="hero-title" class="text-3xl font-semibold">MedGuide</h1>
-        <p class="mt-2">
-          An academic medicine-information assistant prototype.
-        </p>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Navigation -->
+    <header id="navbar">
+      <div class="container">
+        <div class="nav">
+          <a class="logo" href="#hero" aria-label="LeadFlow home">
+            <span class="logo-icon" aria-hidden="true"></span>
+            LeadFlow
+          </a>
+          <nav class="nav-links" aria-label="Main navigation">
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#testimonials">Scenarios</a>
+            <a href="#faq">FAQ</a>
+          </nav>
+          <div class="nav-right">
+            <a class="btn btn-sec" href="#pricing">See features and pricing</a>
+          </div>
+          <details class="mobile-menu" id="mobile-menu">
+            <summary class="menu-toggle" aria-label="Toggle menu">
+              <svg
+                class="menu-open-label"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+              <svg
+                class="menu-close-label"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path d="M6 6l12 12M6 18L18 6" />
+              </svg>
+            </summary>
+            <nav class="mobile-nav" aria-label="Mobile navigation">
+              <a href="#features">Features</a>
+              <a href="#how-it-works">How it works</a>
+              <a href="#testimonials">Scenarios</a>
+              <a href="#faq">FAQ</a>
+              <a href="#pricing">See features and pricing</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <!-- Hero Section -->
+      <section id="hero">
+        <div class="container">
+          <h1 class="h-display" data-reveal>
+            From property records to
+            <span class="sketch-underline underline-yellow">closed deals</span>
+          </h1>
+          <p class="lede" data-reveal>
+            Turn one property record into a listing, a social post and an ad
+            campaign for staff approval. Qualify leads on WhatsApp and track
+            them through to a deal in a Google Sheet.
+          </p>
+          <div class="hero-cta" data-reveal>
+            <a class="btn btn-main btn-blue" href="#how-it-works"
+              >How it works</a
+            >
+            <span class="next-to"
+              >Your team confirms prices and visit times</span
+            >
+          </div>
+          <figure class="hero-visual sketch-window" data-reveal>
+            <figcaption class="sketch-window-bar">
+              <span class="sketch-window-dots" aria-hidden="true"
+                ><i></i><i></i><i></i
+              ></span>
+              <span>LeadFlow workflow</span>
+            </figcaption>
+            <ol class="sketch-flow">
+              <li class="sketch-node sketch-node-blue">
+                <strong class="sketch-stage-title">
+                  <span class="sketch-underline underline-blue">Inventory</span>
+                </strong>
+                <div class="sketch-action">
+                  <strong>Manage property records</strong>
+                  <p>
+                    Add plots and flats, set availability and control who can
+                    edit.
+                  </p>
+                </div>
+                <div class="sketch-action">
+                  <strong>Find properties to add</strong>
+                  <p>
+                    Rank listing matches against your criteria for staff to
+                    review.
+                  </p>
+                </div>
+                <span class="sketch-arrow" aria-hidden="true"></span>
+              </li>
+              <li class="sketch-node sketch-node-yellow">
+                <strong class="sketch-stage-title">
+                  <span class="sketch-underline underline-yellow"
+                    >Marketing</span
+                  >
+                </strong>
+                <div class="sketch-action">
+                  <strong>Draft listings, posts and ads</strong>
+                  <p>
+                    Use property facts to write copy and prepare campaigns with
+                    lead forms.
+                  </p>
+                </div>
+                <div class="sketch-action">
+                  <strong>Approve and publish</strong>
+                  <p>
+                    Staff approve content and budgets. Publish online or export
+                    approved copy.
+                  </p>
+                </div>
+                <span class="sketch-arrow" aria-hidden="true"></span>
+              </li>
+              <li class="sketch-node sketch-node-orange">
+                <strong class="sketch-stage-title">
+                  <span class="sketch-underline underline-orange">Sales</span>
+                </strong>
+                <div class="sketch-action">
+                  <strong>Capture and qualify leads</strong>
+                  <p>
+                    Record the ad source, ask what buyers want on WhatsApp and
+                    match available properties.
+                  </p>
+                </div>
+                <div class="sketch-action">
+                  <strong>Schedule and follow up</strong>
+                  <p>
+                    Check calendars, let staff confirm visits and send approved
+                    follow-ups.
+                  </p>
+                </div>
+                <span class="sketch-arrow" aria-hidden="true"></span>
+              </li>
+              <li class="sketch-node sketch-node-green">
+                <strong class="sketch-stage-title">
+                  <span class="sketch-underline underline-green">Results</span>
+                </strong>
+                <div class="sketch-action">
+                  <strong>Track deals in Google Sheets</strong>
+                  <p>
+                    Sync lead progress. Agents record negotiations and
+                    decisions.
+                  </p>
+                </div>
+                <div class="sketch-action">
+                  <strong>Measure campaign results</strong>
+                  <p>
+                    Compare lead costs by channel and adjust spend within
+                    staff-set limits.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </figure>
+          <div class="hero-trust" data-reveal>
+            <p class="trust-label">Built for real estate sales teams</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features">
+        <div class="container">
+          <h2 class="p-h2" data-reveal>
+            From managing properties to
+            <span class="sketch-underline underline-orange">closing deals</span>
+          </h2>
+          <div class="feature-grid">
+            <div class="feature-card" data-reveal>
+              <div class="feature-icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6" />
+                </svg>
+              </div>
+              <h3>Manage property inventory</h3>
+              <p>
+                Use role-based sign-in to control who can add or update plots,
+                flats and other properties, set availability and review logged
+                changes. Keep owner details and other private fields out of
+                drafts, chats and model inputs.
+              </p>
+            </div>
+            <div class="feature-card" data-reveal>
+              <div class="feature-icon k-c" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M15 15l5 5M16 10.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0Z"
+                  />
+                </svg>
+              </div>
+              <h3>Find properties to add</h3>
+              <p>
+                Search listing sites or review links and listing exports from
+                staff. See ranked matches with reasons and duplicate listings
+                merged. Staff decide which properties to shortlist, hold, buy or
+                reject.
+              </p>
+            </div>
+            <div class="feature-card" data-reveal>
+              <div class="feature-icon k-d" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="m4 16-.5 4 4-.5L19 8l-3.5-3.5L4 16Zm9.5-9.5L17 10M12 20h8"
+                  />
+                </svg>
+              </div>
+              <h3>Draft listings, posts and ads</h3>
+              <p>
+                LeadFlow drafts a listing, a social post and an ad campaign with
+                an audience, budget, schedule and lead form from one property
+                record. It checks the price, size and location against that
+                record before staff review and approve each draft.
+              </p>
+            </div>
+            <div class="feature-card" data-reveal>
+              <div class="feature-icon k-l" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12 3c2 1.5 4 2.3 7 2.8v5.5c0 4.2-2.8 7-7 9.7-4.2-2.7-7-5.5-7-9.7V5.8C8 5.3 10 4.5 12 3Zm-3.5 9 2.2 2.2 4.8-4.7"
+                  />
+                </svg>
+              </div>
+              <h3>Approve and publish marketing</h3>
+              <p>
+                Staff approve listings, posts, campaigns and budgets before
+                publication or launch. Publish from LeadFlow or export the
+                approved copy for manual posting. Track listing status and flag
+                listings for removal when a property is sold.
+              </p>
+            </div>
+            <div class="feature-card" data-reveal>
+              <div class="feature-icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-4 3v-3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm2 5h10M7 13h7"
+                  />
+                </svg>
+              </div>
+              <h3>Capture and qualify leads on WhatsApp</h3>
+              <p>
+                Save each lead’s ad channel and campaign, and avoid duplicate
+                entries by phone number. Chat in English, Urdu or Roman Urdu to
+                learn the lead’s budget, area, plot size and timeline.
+              </p>
+              <p>
+                LeadFlow labels the enquiry as serious or not serious and shows
+                available matches or reports that none fit. Agents handle
+                uncertain chats and confirm prices. A failed send is retried
+                before an agent is alerted.
+              </p>
+            </div>
+            <div class="feature-card" data-reveal>
+              <div class="feature-icon k-c" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M8 4v4m8-4v4M4 10h16m-11 5 2 2 4-4M6 6h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"
+                  />
+                </svg>
+              </div>
+              <h3>Schedule visits and follow up</h3>
+              <p>
+                Check agent, lead and property schedules before an agent
+                confirms the visit. If a time clashes, offer the next free slot.
+              </p>
+              <p>
+                Remind agents when leads go quiet and send approved WhatsApp
+                follow-ups. Follow-ups stop at the message limit, when the lead
+                replies or when the deal closes.
+              </p>
+            </div>
+            <div class="feature-card" data-reveal>
+              <div class="feature-icon k-d" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M3.5 9.5h17m-17 4.5h17m-11-4.5V19m5-9.5V19M5 5h14a1.5 1.5 0 0 1 1.5 1.5v11A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5v-11A1.5 1.5 0 0 1 5 5Z"
+                  />
+                </svg>
+              </div>
+              <h3>Track every lead in Google Sheets</h3>
+              <p>
+                Sync leads and status changes to your team’s Google Sheet. Track
+                New, Contacted, Qualified, Not serious, Visit scheduled,
+                Pending, Deal done and Lost. Agents record negotiations and
+                outcomes, and each lead stays on record.
+              </p>
+            </div>
+            <div class="feature-card" data-reveal>
+              <div class="feature-icon k-l" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 4v16h16M8 16v-4m4 4V9m4 7V6" />
+                </svg>
+              </div>
+              <h3>See what each campaign brings in</h3>
+              <p>
+                Compare cost per lead and cost per serious lead by channel.
+                Automate budget adjustments within limits set by staff. Review
+                logs for approvals, posts, launches, messages and errors.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it Works Section -->
+      <section id="how-it-works">
+        <div class="container">
+          <h2 class="p-h2" data-reveal>
+            How <span class="sketch-underline underline-blue">it works</span>
+          </h2>
+          <div class="process-grid">
+            <div class="process-card" data-reveal>
+              <span class="process-num k-r">01</span>
+              <h3>Build your property inventory</h3>
+              <p>
+                Add a property directly or review ranked listings from portals,
+                links or exports. Authorized staff update availability and keep
+                private details out of marketing and chats.
+              </p>
+              <div class="step-sketch step-sketch-blue">
+                <div class="sketch-paper">
+                  <strong>Listing search</strong>
+                  <span>Ranked matches</span>
+                  <b>Staff shortlist</b>
+                </div>
+                <span class="sketch-arrow" aria-hidden="true"></span>
+                <div class="sketch-paper">
+                  <strong>Property record</strong>
+                  <span>Type · Area · Size</span>
+                  <b>Set availability</b>
+                </div>
+              </div>
+            </div>
+            <div class="process-card" data-reveal>
+              <span class="process-num k-c">02</span>
+              <h3>Draft, approve and publish</h3>
+              <p>
+                LeadFlow drafts a listing, a post and an ad. Staff approve the
+                content, campaign and budget. Publish the approved work, launch
+                the ad or export the copy for manual posting.
+              </p>
+              <div class="step-sketch step-sketch-yellow">
+                <div class="sketch-paper">
+                  <strong>Drafts</strong>
+                  <span>Listing · Post · Ad</span>
+                </div>
+                <span class="sketch-arrow" aria-hidden="true"></span>
+                <div class="sketch-paper">
+                  <strong>Staff approval</strong>
+                  <span>Content · Budget</span>
+                  <b>Publish or export</b>
+                </div>
+              </div>
+            </div>
+            <div class="process-card" data-reveal>
+              <span class="process-num k-d">03</span>
+              <h3>Qualify leads and schedule visits</h3>
+              <p>
+                An ad form records the lead and their campaign. LeadFlow asks
+                what they need on WhatsApp and suggests available matches. The
+                agent handles uncertain chats and confirms visits after a
+                calendar check. Quiet leads get approved follow-ups.
+              </p>
+              <div class="step-sketch step-sketch-orange">
+                <div class="sketch-dialogue">
+                  <span class="sketch-bubble">WhatsApp chat</span>
+                  <span class="sketch-bubble">Match available property</span>
+                </div>
+                <span class="sketch-arrow" aria-hidden="true"></span>
+                <div class="sketch-paper">
+                  <strong>Check calendar</strong>
+                  <span>Visit and follow-up</span>
+                  <b>Agent confirms visit</b>
+                </div>
+              </div>
+            </div>
+            <div class="process-card" data-reveal>
+              <span class="process-num k-l">04</span>
+              <h3>Track deals and improve campaigns</h3>
+              <p>
+                Sales agents record negotiations and deal outcomes in the
+                pipeline that syncs to Google Sheets. Managers compare lead
+                costs by channel and set limits for automatic budget changes.
+              </p>
+              <div class="step-sketch step-sketch-green">
+                <div class="sketch-paper sketch-sheet">
+                  <strong>Google Sheet</strong>
+                  <span>Deal stage</span>
+                  <b>Done or lost</b>
+                </div>
+                <span class="sketch-arrow" aria-hidden="true"></span>
+                <div class="sketch-paper">
+                  <strong>Campaign report</strong>
+                  <span>Cost per serious lead</span>
+                  <b>Budget limits</b>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promise Strip -->
+      <section id="promise-strip">
+        <div class="container">
+          <ul class="promise-strip-row">
+            <li class="promise-strip-item" data-reveal>
+              <svg
+                class="promise-strip-tick t-r"
+                viewBox="0 0 26 22"
+                aria-hidden="true"
+              >
+                <path d="M2 11 L10 19 L24 3" />
+              </svg>
+              <span class="promise-strip-text"
+                >Person approves every listing and post</span
+              >
+            </li>
+            <li class="promise-strip-item" data-reveal>
+              <svg
+                class="promise-strip-tick t-c"
+                viewBox="0 0 26 22"
+                aria-hidden="true"
+              >
+                <path d="M2 11 L10 19 L24 3" />
+              </svg>
+              <span class="promise-strip-text"
+                >Budget approved before any ad launch</span
+              >
+            </li>
+            <li class="promise-strip-item" data-reveal>
+              <svg
+                class="promise-strip-tick t-d"
+                viewBox="0 0 26 22"
+                aria-hidden="true"
+              >
+                <path d="M2 11 L10 19 L24 3" />
+              </svg>
+              <span class="promise-strip-text"
+                >Agent confirms prices and visit times</span
+              >
+            </li>
+            <li class="promise-strip-item" data-reveal>
+              <svg
+                class="promise-strip-tick t-l"
+                viewBox="0 0 26 22"
+                aria-hidden="true"
+              >
+                <path d="M2 11 L10 19 L24 3" />
+              </svg>
+              <span class="promise-strip-text"
+                >Lead history stays on record</span
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Testimonials/Scenarios Section -->
+      <section id="testimonials">
+        <div class="container">
+          <h2 class="p-h2" data-reveal>
+            Built around
+            <span class="sketch-underline underline-green"
+              >the people who use it</span
+            >
+          </h2>
+          <p class="p-body testimonials-stats" data-reveal>
+            Reported by the team, not independently measured: 7 to 11 leads a
+            month, about half are not serious, roughly 4 to 5 serious leads a
+            month.
+          </p>
+          <div class="testimonials-grid">
+            <article class="testimonials-card" data-reveal>
+              <h3 class="testimonials-name">Inventory staff</h3>
+              <p class="testimonials-q">
+                Review matching listings and keep property records current so
+                the sales team knows what it can offer.
+              </p>
+              <div class="step-sketch step-sketch-blue" aria-hidden="true">
+                <div class="sketch-paper">
+                  <strong>Portal matches</strong>
+                  <span>Shortlist properties</span>
+                </div>
+                <span class="sketch-arrow"></span>
+                <div class="sketch-paper">
+                  <strong>Inventory</strong>
+                  <b>Availability updated</b>
+                </div>
+              </div>
+            </article>
+            <article class="testimonials-card" data-reveal>
+              <h3 class="testimonials-name">Marketing staff</h3>
+              <p class="testimonials-q">
+                Check the listings, posts and ads against the property record,
+                then approve the content and budget for launch.
+              </p>
+              <div class="step-sketch step-sketch-yellow" aria-hidden="true">
+                <div class="sketch-paper">
+                  <strong>Campaign draft</strong>
+                  <span>Copy · Budget</span>
+                </div>
+                <span class="sketch-arrow"></span>
+                <div class="sketch-paper">
+                  <strong>Staff review</strong>
+                  <b>Approved to launch</b>
+                </div>
+              </div>
+            </article>
+            <article class="testimonials-card" data-reveal>
+              <h3 class="testimonials-name">Sales agent</h3>
+              <p class="testimonials-q">
+                Pick up a qualified chat, confirm prices and visit times, and
+                record negotiations and the deal outcome.
+              </p>
+              <div class="step-sketch step-sketch-orange" aria-hidden="true">
+                <div class="sketch-dialogue">
+                  <span class="sketch-bubble">Qualified chat</span>
+                  <span class="sketch-bubble">Agent takes over</span>
+                </div>
+                <span class="sketch-arrow"></span>
+                <div class="sketch-paper">
+                  <strong>Calendar</strong>
+                  <b>Visit confirmed</b>
+                </div>
+              </div>
+            </article>
+            <article class="testimonials-card" data-reveal>
+              <h3 class="testimonials-name">Manager</h3>
+              <p class="testimonials-q">
+                Compare how much each channel costs per serious lead, approve
+                campaign budgets and work leads alongside the team.
+              </p>
+              <div class="step-sketch step-sketch-green" aria-hidden="true">
+                <div class="sketch-paper">
+                  <strong>Campaign report</strong>
+                  <span>Cost by channel</span>
+                </div>
+                <span class="sketch-arrow"></span>
+                <div class="sketch-paper">
+                  <strong>Ad spend</strong>
+                  <b>Set budget limits</b>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing">
+        <div class="container">
+          <h2 class="p-h2" data-reveal>
+            Features and
+            <span class="sketch-underline underline-yellow">pricing</span>
+          </h2>
+          <div class="pricing-panel" data-reveal>
+            <div class="pricing-header">
+              <h3 class="pricing-name">The full LeadFlow workflow</h3>
+              <p class="pricing-status">
+                <span class="sketch-underline underline-orange"
+                  >Pricing to be announced</span
+                >
+              </p>
+            </div>
+            <ul class="pricing-list">
+              <li>
+                <svg
+                  class="pricing-tick"
+                  viewBox="0 0 22 19"
+                  aria-hidden="true"
+                >
+                  <path d="M2 10 L8 16 L20 3" />
+                </svg>
+                <div>
+                  <strong>Property inventory and search</strong>
+                  <p>
+                    Manage plots and flats, set availability and review matching
+                    properties from listing sites.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <svg
+                  class="pricing-tick"
+                  viewBox="0 0 22 19"
+                  aria-hidden="true"
+                >
+                  <path d="M2 10 L8 16 L20 3" />
+                </svg>
+                <div>
+                  <strong>Content and campaign approvals</strong>
+                  <p>
+                    Draft listings, social posts and ads. Approve content and
+                    budgets, then publish or export.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <svg
+                  class="pricing-tick"
+                  viewBox="0 0 22 19"
+                  aria-hidden="true"
+                >
+                  <path d="M2 10 L8 16 L20 3" />
+                </svg>
+                <div>
+                  <strong>Lead capture and qualification</strong>
+                  <p>
+                    Track where leads came from, qualify them over WhatsApp and
+                    match them to available properties.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <svg
+                  class="pricing-tick"
+                  viewBox="0 0 22 19"
+                  aria-hidden="true"
+                >
+                  <path d="M2 10 L8 16 L20 3" />
+                </svg>
+                <div>
+                  <strong>Visits and follow-ups</strong>
+                  <p>
+                    Check for calendar conflicts, confirm visits and send
+                    staff-approved follow-ups.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <svg
+                  class="pricing-tick"
+                  viewBox="0 0 22 19"
+                  aria-hidden="true"
+                >
+                  <path d="M2 10 L8 16 L20 3" />
+                </svg>
+                <div>
+                  <strong>Google Sheet deal tracking</strong>
+                  <p>
+                    Follow each lead through visits, negotiations and closing,
+                    with its history in one place.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <svg
+                  class="pricing-tick"
+                  viewBox="0 0 22 19"
+                  aria-hidden="true"
+                >
+                  <path d="M2 10 L8 16 L20 3" />
+                </svg>
+                <div>
+                  <strong>Campaign reporting and spend</strong>
+                  <p>
+                    Compare lead costs by channel, adjust ad spend within
+                    staff-set limits and review activity logs.
+                  </p>
+                </div>
+              </li>
+            </ul>
+            <div class="pricing-footer">
+              <div class="pricing-notes">
+                <p>
+                  An in-app pipeline view is optional. The Google Sheet remains
+                  the main lead record.
+                </p>
+              </div>
+              <a class="btn btn-main btn-yellow" href="#how-it-works"
+                >See the workflow</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq">
+        <div class="container">
+          <h2 class="p-h2" data-reveal>
+            Frequently asked
+            <span class="sketch-underline underline-blue">questions</span>
+          </h2>
+          <div class="faq-grid">
+            <div class="faq-item" data-reveal>
+              <span class="faq-q-mark" aria-hidden="true">Q</span>
+              <h3>Does the AI post or spend money on its own?</h3>
+              <p class="faq-a">
+                Staff approve every listing, post, campaign and budget before
+                publishing, launch or spending.
+              </p>
+            </div>
+            <div class="faq-item" data-reveal>
+              <span class="faq-q-mark" aria-hidden="true">Q</span>
+              <h3>Which platforms does it work with?</h3>
+              <p class="faq-a">
+                LeadFlow covers listings for OLX and Zameen.com, social content
+                for TikTok, Facebook and Instagram, and campaigns for Facebook,
+                Instagram and YouTube. Staff can also export approved copy for
+                manual posting.
+              </p>
+            </div>
+            <div class="faq-item" data-reveal>
+              <span class="faq-q-mark" aria-hidden="true">Q</span>
+              <h3>Which languages does the chat use?</h3>
+              <p class="faq-a">
+                The WhatsApp workflow covers English, Urdu and Roman Urdu. A
+                sales agent takes over unsure chats and approves prices and
+                visit times.
+              </p>
+            </div>
+            <div class="faq-item" data-reveal>
+              <span class="faq-q-mark" aria-hidden="true">Q</span>
+              <h3>What if the AI is unsure?</h3>
+              <p class="faq-a">
+                The chat goes to a sales agent for review. The agent confirms
+                prices, visit times and other commitments.
+              </p>
+            </div>
+            <div class="faq-item" data-reveal>
+              <span class="faq-q-mark" aria-hidden="true">Q</span>
+              <h3>How are owner details kept private?</h3>
+              <p class="faq-a">
+                Private inventory fields such as owner details are reserved for
+                authorized staff and kept out of drafts, chats and model inputs.
+              </p>
+            </div>
+            <div class="faq-item" data-reveal>
+              <span class="faq-q-mark" aria-hidden="true">Q</span>
+              <h3>Can we keep using our Google Sheet?</h3>
+              <p class="faq-a">
+                Keep your existing Google Sheet and sync lead updates as the
+                deal progresses. Sales agents record the final outcome.
+              </p>
+            </div>
+            <div class="faq-item" data-reveal>
+              <span class="faq-q-mark" aria-hidden="true">Q</span>
+              <h3>Can we search for properties to add to inventory?</h3>
+              <p class="faq-a">
+                Search listing sites using staff-set criteria. Staff can also
+                provide links or exports for review and decide which properties
+                to shortlist, hold, buy or reject.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Section -->
+      <section id="final-cta">
+        <div class="container">
+          <div class="final-cta-inner">
+            <h2 class="h-display final-cta-h" data-reveal>
+              What should LeadFlow
+              <span class="sketch-underline underline-green">solve next?</span>
+            </h2>
+            <p class="lede final-cta-sub" data-reveal>
+              Tell me where your real estate team loses time, or send me a
+              question about how LeadFlow fits your workflow.
+            </p>
+            <div class="final-cta-cta" data-reveal>
+              <a
+                class="btn btn-main btn-orange"
+                href="mailto:naveediqbal4765@gmail.com?subject=LeadFlow"
+                >Send a note</a
+              >
+              <p class="final-cta-email">naveediqbal4765@gmail.com</p>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-row">
+          <a class="logo" href="#hero" aria-label="LeadFlow home">
+            <span class="logo-icon" aria-hidden="true"></span>
+            LeadFlow
+          </a>
+          <span class="footer-by">
+            Real estate sales<br />
+            and marketing
+          </span>
+          <div class="footer-legal">
+            <span>Staff approval before publishing and spending</span>
+          </div>
+        </div>
+        <p class="footer-disclaimer">
+          LeadFlow keeps a record of lead status changes, approvals and campaign
+          activity.
+        </p>
+      </div>
+    </footer>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
